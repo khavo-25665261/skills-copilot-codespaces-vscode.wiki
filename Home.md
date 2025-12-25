@@ -1,8 +1,3 @@
-# AI Training – Verified Certification-Oriented Links (Merged)
-
-> Updated items (fixed URLs): **LangSmith Essentials**, **dbt Analytics Engineer Certification exam**, **Semantic Kernel Coursera course**, **MCP Mastery Coursera course**.  
-> Note: W&B course pages may show access restrictions depending on region (notice on their site). If blocked, use the DataCamp alternatives in the Context Curation section.
-
 ---
 
 ## KNOWLEDGE ENGINEERING
